@@ -1,11 +1,27 @@
 > See [commit history](https://github.com/futagoza/node-child-process/commits) for a full list of changes.
 
+<a name="2.0.4"></a>
+## [v2.0.4](https://github.com/futagoza/node-child-process/compare/v2.0.3...v2.0.4) (2026-09-17)
+
+* DEV: Updated devDependencies
+* Fix error thrown when optional arguments (_argv_ or _options_) missing
+
 <a name="2.0.3"></a>
-## [v2.0.3](https://github.com/futagoza/node-child-process/compare/v2.0.0...v2.0.3) (2026-07-23)
+## [v2.0.3](https://github.com/futagoza/node-child-process/compare/v2.0.2...v2.0.3) (2026-07-23)
 
 * DEV: Updated devDependencies
 * DEV: Update bump scripts
 * Ensure types are properly exported
+
+<a name="2.0.2"></a>
+## [v2.0.2](https://github.com/futagoza/node-child-process/compare/v2.0.1...v2.0.2) (2026-07-07)
+
+* Also make sure we rebuild before release 😅
+
+<a name="2.0.1"></a>
+## [v2.0.1](https://github.com/futagoza/node-child-process/compare/v2.0.0...v2.0.1) (2026-07-07)
+
+* Fix types missing from exports
 
 <a name="2.0.0"></a>
 ## [v2.0.0](https://github.com/futagoza/node-child-process/compare/v1.1.0...v2.0.0) (2026-07-07)

@@ -66,14 +66,20 @@ export function normalizeArguments( args: UnsortedArguments ): NormalizedArgumen
 
     if ( argv == null ) {
 
-        if ( options == null ) throw new TypeError( "Neither `argv` or `options` were passed!" )
+        if ( options == null ) {
 
-        argv = ( options.args ?? options.argv ) as string[]
+            argv = []
 
-        if ( ! Array.isArray( argv ) ) {
+        } else {
 
-            argv = command.split( options.ws ?? " " )
-            command = argv.shift() as string
+            argv = ( options.args ?? options.argv ) as string[]
+
+            if ( ! Array.isArray( argv ) ) {
+
+                argv = command.split( options.ws ?? " " )
+                command = argv.shift() as string
+
+            }
 
         }
 
